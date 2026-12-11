@@ -50,3 +50,9 @@ Thumbs.db
 *.config.local
 /private/
 
+# Rust build artifacts
+/target/
+
+# Lockfiles are ignored above, but this crate's lockfile must be committed
+!Cargo.lock
+

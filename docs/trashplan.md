@@ -1,3 +1,8 @@
+
+DO NOT GIVE A FUCK ABOUT THIS SHIT, THIS IS DUMB AND NOT THW THING I WANT
+
+
+
 # Lestrade — Inline Review Tag Indexer (working plan)
 
 Status: draft / trash plan. Not final. Project directory: `/mnt/sda4/projects/Lestrade`.
@@ -9,7 +14,7 @@ agent can answer "what's left to review?" without reading files. Scanner in, too
 
 The tag convention is already in use in the user's environment:
 
-- `// <instruction> ...` — explicit directive. Execute it, then delete the tagged comment.
+- `// <i> or <instruction> ...` — explicit directive. Execute it, then delete the tagged comment.
 - `// <question> ...` — a question to answer during review.
 - `// <question:N> ...` — same, using the next N lines as context.
 - `// <question:N:cID> ...` — next N lines plus every span marked by `<cID:M>` anywhere.
